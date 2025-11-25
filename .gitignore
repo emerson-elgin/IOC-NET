@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Data
+data/paired/underwater/*
+data/paired/gt/*
+data/detection/images/*
+!data/.gitkeep
+
+# Outputs
+outputs/checkpoints/*
+outputs/logs/*
+outputs/results/*
+!outputs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Weights
+*.pth
+*.onnx
+*.engine

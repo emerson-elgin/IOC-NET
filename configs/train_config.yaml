@@ -1,0 +1,35 @@
+# Training Configuration
+experiment_name: "underwater_enhancement_v1"
+seed: 42
+
+data:
+  paired_data_path: "data/paired"
+  batch_size: 16
+  num_workers: 4
+  image_size: [256, 256]
+  augmentation: true
+
+model:
+  architecture: "physics_unet"
+  in_channels: 3
+  out_channels: 3
+  base_features: 64
+  physics_guided: true
+
+training:
+  epochs: 100
+  learning_rate: 0.0001
+  optimizer: "adam"
+  scheduler: "cosine"
+  warmup_epochs: 5
+  
+loss:
+  l1_weight: 1.0
+  ssim_weight: 0.5
+  perceptual_weight: 0.3
+  smoothness_weight: 0.1
+
+logging:
+  log_interval: 10
+  checkpoint_interval: 5
+  use_wandb: true

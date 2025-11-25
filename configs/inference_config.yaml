@@ -1,0 +1,18 @@
+# Inference Configuration
+model:
+  checkpoint_path: "outputs/checkpoints/best_model.pth"
+  architecture: "physics_unet"
+  device: "cuda"
+
+preprocessing:
+  resize: [256, 256]
+  normalize: true
+
+postprocessing:
+  apply_gamma: true
+  gamma_value: 1.2
+  
+output:
+  save_path: "outputs/results"
+  format: "png"
+  visualize: true

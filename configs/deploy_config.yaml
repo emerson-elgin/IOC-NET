@@ -1,0 +1,16 @@
+# Deployment Configuration
+optimization:
+  quantization: true
+  pruning: false
+  tensorrt: true
+  onnx_export: true
+
+deployment:
+  mode: "edge"  # edge, cloud, hybrid
+  batch_size: 1
+  max_latency_ms: 100
+  
+docker:
+  image_name: "underwater-ai"
+  tag: "latest"
+  port: 8000
